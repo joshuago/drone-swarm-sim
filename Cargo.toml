@@ -1,0 +1,23 @@
+[package]
+name = "drone-swarm-sim"
+version = "0.1.0"
+edition = "2024"
+default-run = "drone-swarm-sim"
+
+[[bin]]
+name = "drone-swarm-sim"
+path = "src/main.rs"
+
+[[bin]]
+name = "generate-formations"
+path = "src/bin/generate_formations.rs"
+
+[dependencies]
+gl = "0.14"
+glutin = "0.32"
+glutin-winit = "0.5"
+winit = "0.30"
+raw-window-handle = "0.6"
+nalgebra = { version = "0.32", features = ["serde-serialize"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
